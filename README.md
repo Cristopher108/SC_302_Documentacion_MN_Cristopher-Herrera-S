@@ -1,1 +1,1 @@
-# SC_302_Documentacion_MN_Cristopher-Herrera-S
+Esta es mi primera practica con Github
